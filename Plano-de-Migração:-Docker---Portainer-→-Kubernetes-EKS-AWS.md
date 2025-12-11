@@ -38,6 +38,7 @@ Atividades manuais:
 
 - Hardware: $270/mês
 - Operacional: $1.000/mês
+
 TOTAL ATUAL: $1.270/mês
 
 ## 3. PROPOSTA EKS
