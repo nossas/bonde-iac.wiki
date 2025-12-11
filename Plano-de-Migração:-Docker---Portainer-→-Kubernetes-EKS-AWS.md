@@ -35,8 +35,9 @@ Atividades manuais:
 ✓ Configuração manual de rede
 
 ### C. Custo Total Atual:
-Hardware: $270/mês
-Operacional: $1.000/mês
+
+- Hardware: $270/mês
+- Operacional: $1.000/mês
 TOTAL ATUAL: $1.270/mês
 
 ## 3. PROPOSTA EKS
