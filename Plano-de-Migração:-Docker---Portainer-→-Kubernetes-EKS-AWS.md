@@ -1,5 +1,3 @@
-# Plano de Migração: Docker + Portainer → Kubernetes EKS AWS
-
 ## 1. OBJETIVO PRINCIPAL
 
 **Migrar a infraestrutura atual** (2 servidores c5.2xlarge com Docker + Portainer manual) para **Kubernetes EKS AWS** com:
