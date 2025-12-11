@@ -50,12 +50,13 @@ Cluster EKS com:
 
 Total: 4 vCPUs, 16 GB RAM
 
+```text
 Namespaces:
 ├── production (apps reais)
 ├── sandbox (staging - 20% recursos)
 ├── monitoring (Prometheus/Grafana)
-└── infrastructure (ingress, cert-manager)
-
+└── shared (ingress, cert-manager)
+```
 
 ### B. Custo EKS Estimado:
 
