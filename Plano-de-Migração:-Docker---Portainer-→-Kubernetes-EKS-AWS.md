@@ -27,12 +27,12 @@ Manutenção Docker + Portainer:
 Total: $1.000/mês
 
 Atividades manuais:
-✓ Gerenciar containers manualmente
-✓ Backup/restore manual
-✓ Scaling manual
-✓ Troubleshooting complexo
-✓ Updates manuais de segurança
-✓ Configuração manual de rede
+- ✓ Gerenciar containers manualmente
+- ✓ Backup/restore manual
+- ✓ Scaling manual
+- ✓ Troubleshooting complexo
+- ✓ Updates manuais de segurança
+- ✓ Configuração manual de rede
 
 ### C. Custo Total Atual:
 
@@ -75,12 +75,12 @@ Manutenção Kubernetes:
 Custo: $250/mês
 
 Atividades automatizadas:
-✓ Auto-scaling (HPA + Cluster Autoscaler)
-✓ Rolling updates automáticos
-✓ Self-healing automático
-✓ Backup automático (Velero)
-✓ Security patches automáticos
-✓ Monitoring centralizado
+- ✓ Auto-scaling (HPA + Cluster Autoscaler)
+- ✓ Rolling updates automáticos
+- ✓ Self-healing automático
+- ✓ Backup automático (Velero)
+- ✓ Security patches automáticos
+- ✓ Monitoring centralizado
 
 ### D. Custo Total Proposto:
 
